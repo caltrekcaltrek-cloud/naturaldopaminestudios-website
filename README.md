@@ -12,4 +12,5 @@ Static site for NaturalDopamineStudios, hosted on GitHub Pages. No build step: e
 | `app-ads.txt` | AdMob seller file. Must stay at the site root |
 | `styles.css` | All styling |
 | `assets/` | Studio logo and game icons |
-| `CNAME` | Custom domain for GitHub Pages |
+| `CNAME` | Custom domain for GitHub Pages: naturaldopaminestudios.com |
+| `tools/build.py` | Regenerates the main pages: `python3 tools/build.py .` from the repo root. Set `live=True` on a game once it is public on Google Play |
