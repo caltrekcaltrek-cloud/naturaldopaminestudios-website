@@ -1,6 +1,6 @@
 import sys, os
 S = sys.argv[1]
-EMAIL = "caltrekcaltrek@gmail.com"
+EMAIL = "info@naturaldopaminestudios.com"
 PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3c-.2.2-.3.6-.3 1v17.4c0 .4.1.8.3 1l9.7-9.7L3.6 2.3zm10.8 10.8 2.9 2.9-11.1 6.3 8.2-9.2zm0-2.2L6.2 1.7l11.1 6.3-2.9 2.9zm3.9 4.4-3-3 3-3 3.4 1.9c1 .6 1 1.5 0 2.1l-3.4 2z"/></svg>'
 
 APPS = [
