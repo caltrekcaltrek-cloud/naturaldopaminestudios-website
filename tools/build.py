@@ -6,7 +6,7 @@ PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3c-.2.2-.3.6
 APPS = [
   dict(slug="laneguard", name="Lane Guard", genre="Tower defense",
        pkg="com.naturaldopaminestudio.laneguard", live=False,
-       desc="Hold the lane! Build towers, unleash ultimates, beat the lords, then ascend and grow stronger across 200 stages. Plus a Daily Challenge with optional online leaderboards."),
+       desc="One road, one Beacon, one Guard. Build and evolve five kinds of towers on a hand-built miniature battlefield, beat eight lords and keep the Beacon burning across 200 stages. Plus a Daily Challenge with optional online leaderboards."),
   dict(slug="empirestreet", name="Empire Street", genre="Idle tycoon",
        pkg="com.naturaldopaminestudio.empirestreet", live=False,
        desc="From lemonade stand to city empire. Grow a street of small shops into a business empire. Upgrade your businesses, prepare for storms and other disasters before they hit, and climb the daily and weekly leaderboards."),
@@ -15,7 +15,10 @@ APPS = [
        desc="Route the wagons, light the yard. Set the switches so every wagon rolls into the right siding: four of a color couple up and leave. Switches flip after every wagon, so plan ahead. Hundreds of levels, plays offline."),
   dict(slug="beeline", name="Bee Line", genre="Puzzle",
        pkg="com.naturaldopaminestudios.beeline", live=False,
-       desc="A calm, clever honeycomb puzzle. Tap a bee to free it, match three in your flower tray and keep the tray clear. Hundreds of levels, a new Daily Puzzle every day, and it plays offline."),
+       desc="A calm, clever honeycomb puzzle. Tap a bee to free it, match three in your flower tray and keep the tray clear. Queen bees, spinning combs, hundreds of levels and a new Daily Puzzle every day. Plays offline."),
+  dict(slug="groveblocks", name="Grove Blocks", genre="Block puzzle",
+       pkg="com.naturaldopaminestudios.groveblocks", live=False,
+       desc="A relaxing block puzzle with a garden twist. Fit blocks on the board and clear rows and columns to make hidden buds bloom. Garden levels, an endless Classic mode, no timer, and it plays offline."),
 ]
 
 def head(title, active, root=""):
@@ -26,7 +29,7 @@ def head(title, active, root=""):
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{title}</title>
-  <meta name="description" content="NaturalDopamineStudios is an independent studio making feel-good mobile games: Lane Guard, Empire Street and Bee Line.">
+  <meta name="description" content="NaturalDopamineStudios is an independent studio making feel-good mobile games: Lane Guard, Empire Street, Lantern Junction, Bee Line and Grove Blocks.">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/styles.css">
@@ -110,7 +113,7 @@ write("index.html", head("NaturalDopamineStudios · Feel-good mobile games", "ho
 write("support.html", head("Support · NaturalDopamineStudios", "support") + f'''  <main class="page">
     <div class="container prose">
       <h1>Support</h1>
-      <p class="updated">Need help with Lane Guard, Empire Street or Bee Line? We're here for you.</p>
+      <p class="updated">Need help with one of our games? We're here for you.</p>
 
       <div class="contact-card">
         <p>Email us and we'll usually reply within 1 to 2 business days:</p>
@@ -144,7 +147,7 @@ items = "".join(f'''        <li><a href="/{a['slug']}/privacy/"><img src="/asset
 write("privacy.html", head("Privacy · NaturalDopamineStudios", "privacy") + f'''  <main class="page">
     <div class="container prose">
       <h1>Privacy</h1>
-      <p class="updated">Last updated: December 4, 2026</p>
+      <p class="updated">Last updated: December 15, 2026</p>
 
       <h2>Our games</h2>
       <p>Each game has its own privacy policy that explains exactly what it collects, which ad and leaderboard services it uses, and the choices you have.</p>

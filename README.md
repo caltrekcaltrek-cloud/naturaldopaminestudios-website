@@ -7,7 +7,7 @@ Static site for NaturalDopamineStudios, hosted on GitHub Pages. No build step: e
 | `index.html` | Landing page and the game cards |
 | `support.html` | Support email and FAQ (use as the store support URL) |
 | `privacy.html` | Privacy hub linking each game's policy |
-| `laneguard/privacy/`, `empirestreet/privacy/`, `beeline/privacy/` | Each game's full privacy policy |
+| `<game>/privacy/` (laneguard, empirestreet, lanternjunction, beeline, groveblocks) | Each game's full privacy policy |
 | `terms.html` | Terms of use |
 | `app-ads.txt` | AdMob seller file. Must stay at the site root |
 | `styles.css` | All styling |
