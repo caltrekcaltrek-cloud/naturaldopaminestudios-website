@@ -1,5 +1,6 @@
 import sys, os
 S = sys.argv[1]
+ICONV = "20261215"  # bump when any game icon changes, so browsers fetch the new file
 EMAIL = "info@naturaldopaminestudios.com"
 PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3c-.2.2-.3.6-.3 1v17.4c0 .4.1.8.3 1l9.7-9.7L3.6 2.3zm10.8 10.8 2.9 2.9-11.1 6.3 8.2-9.2zm0-2.2L6.2 1.7l11.1 6.3-2.9 2.9zm3.9 4.4-3-3 3-3 3.4 1.9c1 .6 1 1.5 0 2.1l-3.4 2z"/></svg>'
 
@@ -66,7 +67,7 @@ def card(a):
              if a.get("live") else
              f'<span class="store-badge soon" aria-label="{a['name']} is coming soon to Google Play">{PLAY}<span>Coming soon to<strong>Google Play</strong></span></span>')
     return f'''        <article class="app-card" id="{a['slug']}">
-          <div class="app-icon"><img src="/assets/{a['slug']}-icon.png" alt="{a['name']} icon" width="72" height="72"></div>
+          <div class="app-icon"><img src="/assets/{a['slug']}-icon.png?v={ICONV}" alt="{a['name']} icon" width="72" height="72"></div>
           <h3>{a['name']}</h3>
           <p class="app-genre">{a['genre']}</p>
           <p>{a['desc']}</p>
@@ -142,7 +143,7 @@ write("support.html", head("Support · NaturalDopamineStudios", "support") + f''
   </main>
 ''' + FOOT)
 
-items = "".join(f'''        <li><a href="/{a['slug']}/privacy/"><img src="/assets/{a['slug']}-icon.png" alt="">{a['name']} privacy policy</a></li>
+items = "".join(f'''        <li><a href="/{a['slug']}/privacy/"><img src="/assets/{a['slug']}-icon.png?v={ICONV}" alt="">{a['name']} privacy policy</a></li>
 ''' for a in APPS)
 write("privacy.html", head("Privacy · NaturalDopamineStudios", "privacy") + f'''  <main class="page">
     <div class="container prose">
