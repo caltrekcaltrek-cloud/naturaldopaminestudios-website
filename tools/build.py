@@ -6,7 +6,7 @@ PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.3c-.2.2-.3.6
 
 APPS = [
   dict(slug="laneguard", name="Lane Guard", genre="Tower defense",
-       pkg="com.naturaldopaminestudio.laneguard", live=False,
+       pkg="com.naturaldopaminestudio.laneguard", live=True,
        desc="One road, one Beacon, one Guard. Build and evolve five kinds of towers on a hand-built miniature battlefield, beat eight lords and keep the Beacon burning across 200 stages. Plus a Daily Challenge with optional online leaderboards."),
   dict(slug="empirestreet", name="Empire Street", genre="Idle tycoon",
        pkg="com.naturaldopaminestudio.empirestreet", live=False,
